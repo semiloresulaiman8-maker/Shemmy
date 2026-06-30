@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <title>sulaiman Homes and Realty</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featured Properties - Zircon Realty</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #1a1a1a;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* --- Section Navigation / Tab Styling from Image --- */
+        .tab-header {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+
+        .tab-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: #a0a0a0;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .tab-title.active {
+            color: #000000;
+        }
+
+        /* The underline accent below the active tab */
+        .tab-title.active::after {
+            content: '';
+            position: absolute;
+            bottom: -11px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #000000;
+        }
+
+        /* --- Responsive Grid System --- */
+        /* Default Mobile: 1 Column */
+        .property-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        /* Tablet/Desktop Screens */
+        @media (min-width: 768px) {
+            .property-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .property-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* --- Minimalist Card Styling --- */
+        .card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            border: none; /* Removed heavy borders */
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Title styling matched to image headers */
+        .title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #000000;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        /* Centered Image Container */
+        .image-container {
+            width: 100%;
+            height: 160px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain; /* Keeps transparent background house images fitting perfectly */
+        }
+
+        /* --- Horizontal Specs Layout (Exactly like the car layout) --- */
+        .specs-row {
+            display: flex;
+            justify-content: flex-start;
+            gap: 24px;
+            margin-top: auto; /* Aligns specs container to bottom of layout */
+        }
+
+        .spec-item {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        /* Top row numeric value */
+        .spec-value {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        /* Bottom descriptive micro label */
+        .spec-label {
+            font-size: 0.72rem;
+            font-weight: 500;
+            color: #8e8e93;
+            text-transform: capitalize;
+        }
+         /* Reset basic margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* The Main Navigation Container */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Pushes logo to left, links to right */
+  align-items: center;
+  background-color: #111111; /* Sleek, near-black color */
+  padding: 15px 30px;
+}
+
+/* Logo Styling */
+.logo {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Navigation Links Container */
+.nav-links {
+  list-style: none; /* Removes bullet points */
+  display: flex;
+  gap: 20px; /* Spacing between links */
+}
+
+/* Individual Link Styling */
+.nav-links a {
+  color: #aaaaaa; /* Muted gray for non-active links */
+  text-decoration: none; /* Removes underline */
+  font-size: 16px;
+  transition: color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+  color: #ffffff; /* Turns crisp white on hover */
+}
+    </style>
+</head>
+<body>
+  <nav class="navbar">
+  <a href="#" class="navbar-logo">
+    <img src="e.png" alt="Company Logo"width="100px" height="100px">
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="listing.html">listing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+<h2 style="padding-bottom:50px;">Welcome to sulaiman Homes and Realty!</h2>
+    <div class="container">
+        
+        <div class="tab-header">
+            <div class="tab-title active">Residential Hot Sale</div>
+            <div class="tab-title">Commercial Properties</div>
+        </div>
+        
+        <div class="property-grid">
+
+            <div class="card">
+                <h2 class="title">TIGGO HOUSE 9</h2>
+                <div class="image-container">
+                    <img src="f.jpg" alt="Luxury House Layout"width="700px" height="700px">
+                </div>
+                <div class="specs-row">
+                    <div class="spec-item">
+                        <span class="spec-value">₦150M</span>
+                        <span class="spec-label">Price</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">Furnished</span>
+                        <span class="spec-label">Status</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">5 Bed</span>
+                        <span class="spec-label">Type</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 class="title">TIGGO HOUSE 8 PRO</h2>
+                <div class="image-container">
+                    <img src="w.jpg" alt="Modern Duplex Layout"width="500px" height="500px">
+                </div>
+                <div class="specs-row">
+                    <div class="spec-item">
+                        <span class="spec-value">₦85M</span>
+                        <span class="spec-label">Price</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">Unfurnished</span>
+                        <span class="spec-label">Status</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">4 Bed</span>
+                        <span class="spec-label">Type</span>
+                    </div>
+                </div>
+            </div>
+<body style="background-color:lightblue;">
+    </head>
+    <body>
+            <div class="card">
+                <h2 class="title">APAPA COMPLEX</h2>
+                <div class="image-container">
+                    <img src="g.jpg" alt="Commercial Unit"width="500px" height="500px">
+                    
+                </div>
+                <div class="specs-row">
+                    <div class="spec-item">
+                        <span class="spec-value">₦450M</span>
+                        <span class="spec-label">Price</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">Unfurnished</span>
+                        <span class="spec-label">Status</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">Office</span>
+                        <span class="spec-label">Type</span>
+                    </div>
+                </div>
+            </div>
+          <div class="card">
+               <div class="card">
+                <h2 class="title"> LEKKI COMPLEX </h2>
+                <div class="image-container">
+                    <img src="l.jpg" alt="Luxury House Layout"width="700px" height="700px">
+                </div>
+                <div class="specs-row">
+                    <div class="spec-item">
+                        <span class="spec-value">₦700M</span>
+                        <span class="spec-label">Price</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">Furnished</span>
+                        <span class="spec-label">Status</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">5 Bed</span>
+                        <span class="spec-label">Type</span>
+                    </div>
+                </div>
+            </div>
+    
+
+</body>
+</html>
+
+<div style-"padding:20px 50px;">
+ <div id="index.html"style="margin      bottom:40px;padding:100px;">
+  
+<!--  
+<p><Strong>Where Luxury Meets Homes</Strong>. We are committed to providing exceptional real estate services that help individuals, families, and investors find the perfect property to meet their needs. With a focus on trust, professionalism, and customer satisfaction, we strive to make every real estate journey smooth, rewarding, and successful.
+
+Whether you are searching for your dream home, looking for profitable investment opportunities, or seeking expert real estate guidance, our team is here to support you every step of the way. We believe that every property is more than just a building—it is a foundation for a brighter future, lasting memories, and long-term success.
+
+At sulaiman Homes and Realty, we combine market expertise, personalized service, and a commitment to excellence to help our clients make confident and informed real estate decisions. Your goals are our priority, and we look forward to helping you find the right property and unlock new opportunities.</p>
+<a href=#About.estate style="text-decoration:none;font-weight:bold;">Learn More About Us &rarr;</a>
+
+<img src="IMG_8480.PNG" alt="The sulaiman Homes and Realty logo represents trust, stability, and excellence in the real estate industry. The design combines modern aesthetics with professional elements that symbolize homes, property ownership, and growth. It reflects our commitment to helping individuals, families, and investors find quality real estate solutions." style="max-width:100%; height: auto;">
+<img src="HOUSE.PNG" style="max-width:100%; height: auto;">
+</div>
+</div>
+-->
